@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-10-28",
+  "source": "https://api2.warera.io/docs/",
+  "schemaSource": "https://api2.warera.io/docs/swagger-ui-init.js",
+  "verification": "Saved same-day official schema; later refresh returned HTTP200 with empty body. Employee roster from official announcement and successful census GET responses.",
+  "readOnly": true,
+  "queryTransport": "GET",
+  "employeeEndpoint": "employee.getCompanyRoster",
+  "capturedCompanyRosters": 835,
+  "publicReleaseNotes": "https://warera.io/en/articles/v0-27-0bfe36",
+  "liveSearchVerification": {
+    "date": "2026-10-28",
+    "method": "search.searchAnything",
+    "status": 200,
+    "responseShape": [
+      "userIds",
+      "muIds",
+      "countryIds",
+      "regionIds",
+      "partyIds",
+      "allianceIds",
+      "hasData"
+    ],
+    "note": "Direct official API read verified name search returns ID groups; the client hydrates matching user profiles."
+  }
+}

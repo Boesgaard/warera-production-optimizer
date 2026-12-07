@@ -1,0 +1,1516 @@
+{
+  "observedAt": "2026-11-02T01:35:03.883347+00:00",
+  "source": "WarEra API employee.getCompanyRoster, 2 November 2026",
+  "player": {
+    "_id": "6a0cb2f8d164a1cfbf44e567",
+    "username": "Hegav",
+    "country": "6813b6d446e731854c7ac7e5",
+    "skills": {
+      "energy": {
+        "level": 10,
+        "currentBarValue": 0,
+        "value": 200,
+        "total": 200,
+        "hourlyBarRegen": 20,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "stamina": {
+        "level": 0,
+        "currentBarValue": 0,
+        "value": 100,
+        "total": 100,
+        "hourlyBarRegen": 10,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "health": {
+        "level": 0,
+        "currentBarValue": 10,
+        "value": 100,
+        "total": 100,
+        "hourlyBarRegen": 10,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "hunger": {
+        "level": 0,
+        "currentBarValue": 0,
+        "value": 4,
+        "total": 4,
+        "hourlyBarRegen": 0.4,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "attack": {
+        "level": 0,
+        "ammoPercent": 10,
+        "buffsPercent": 0,
+        "debuffsPercent": 0,
+        "militaryRankPercent": 27,
+        "value": 100,
+        "total": 218,
+        "prestige": 0,
+        "weapon": 56,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "companies": {
+        "level": 6,
+        "value": 8,
+        "total": 8,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "production": {
+        "level": 10,
+        "currentBarValue": 10,
+        "value": 60,
+        "total": 60,
+        "hourlyBarRegen": 6,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "criticalChance": {
+        "level": 0,
+        "value": 10,
+        "total": 20,
+        "prestige": 0,
+        "weapon": 10,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "criticalDamages": {
+        "level": 0,
+        "value": 100,
+        "equipment": 28,
+        "total": 128,
+        "prestige": 0,
+        "weapon": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "armor": {
+        "level": 0,
+        "equipment": 7,
+        "total": 7,
+        "totalAfterSoftCap": 15,
+        "prestige": 0,
+        "value": null,
+        "weapon": null,
+        "overflow": null,
+        "limited": null
+      },
+      "precision": {
+        "level": 0,
+        "value": 50,
+        "total": 55,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": 5,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "dodge": {
+        "level": 0,
+        "equipment": null,
+        "total": 0,
+        "totalAfterSoftCap": null,
+        "prestige": 0,
+        "value": null,
+        "weapon": null,
+        "overflow": null,
+        "limited": null
+      },
+      "lootChance": {
+        "level": 2,
+        "value": 9,
+        "total": 9,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      },
+      "management": {
+        "level": 8,
+        "value": 9,
+        "total": 9,
+        "prestige": 0,
+        "weapon": null,
+        "equipment": null,
+        "overflow": null,
+        "limited": null,
+        "totalAfterSoftCap": null
+      }
+    }
+  },
+  "companies": [
+    {
+      "_id": "6a1d5c63dfffb1404a52ff7a",
+      "name": "Steel Armstrong",
+      "user": "6a0cb2f8d164a1cfbf44e567",
+      "region": "6813b7069403bc4170a5d7f5",
+      "itemCode": "cookedFish",
+      "activeUpgradeLevels": {
+        "storage": 2,
+        "automatedEngine": 6,
+        "breakRoom": 3
+      },
+      "roster": {
+        "employees": [
+          {
+            "_id": "6ae07e8f06a59ed6db05c69a",
+            "owner": "6a0cb2f8d164a1cfbf44e567",
+            "company": "6a1d5c63dfffb1404a52ff7a",
+            "region": "6813b7069403bc4170a5d7f5",
+            "name": "Sarah Mertz",
+            "gender": "female",
+            "age": 43,
+            "base": {
+              "production": 7,
+              "luck": 7,
+              "responsibility": 3
+            },
+            "trained": {
+              "production": 4,
+              "luck": 4,
+              "responsibility": 0
+            },
+            "revealed": {
+              "production": true,
+              "luck": true,
+              "responsibility": true
+            },
+            "traits": [
+              {
+                "code": "mentor",
+                "revealed": true
+              }
+            ],
+            "potential": 7,
+            "potentialMax": 10,
+            "wage": 0.12474,
+            "wageExpectation": 0.72,
+            "nationality": "6813b6d446e731854c7ac7e5",
+            "retireAskAt": "2026-11-23T10:35:59.127Z",
+            "createdAt": "2026-10-27T10:35:59.127Z",
+            "updatedAt": "2026-11-02T01:20:06.402Z",
+            "__v": 0,
+            "lastTrainedAt": "2026-11-02T01:20:01.050Z",
+            "trainingsToday": 1,
+            "trainingHistory": [
+              {
+                "card": "drill",
+                "rarity": "common",
+                "stat": "production",
+                "delta": 1,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 1
+                },
+                "pickedAt": "2026-10-27T10:37:57.286Z"
+              },
+              {
+                "card": "negotiation",
+                "rarity": "rare",
+                "delta": 0.2,
+                "outcome": {
+                  "wageExpectation": 0.72
+                },
+                "pickedAt": "2026-10-28T11:51:44.940Z"
+              },
+              {
+                "card": "habit",
+                "rarity": "rare",
+                "traitTo": "mentor",
+                "outcome": {
+                  "gained": [
+                    {
+                      "code": "mentor",
+                      "revealed": true
+                    }
+                  ]
+                },
+                "pickedAt": "2026-10-29T06:29:18.305Z"
+              },
+              {
+                "card": "drill",
+                "rarity": "common",
+                "stat": "production",
+                "delta": 1,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 1
+                },
+                "pickedAt": "2026-10-30T00:01:45.810Z"
+              },
+              {
+                "card": "drill",
+                "rarity": "legendary",
+                "stat": "luck",
+                "delta": 4,
+                "outcome": {
+                  "stat": "luck",
+                  "statGain": 4
+                },
+                "pickedAt": "2026-10-31T07:24:01.986Z"
+              },
+              {
+                "card": "drill",
+                "rarity": "uncommon",
+                "stat": "production",
+                "delta": 2,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 2
+                },
+                "pickedAt": "2026-11-01T01:12:36.083Z"
+              },
+              {
+                "card": "secondWind",
+                "rarity": "rare",
+                "delta": 2,
+                "outcome": {
+                  "potentialMax": 10
+                },
+                "pickedAt": "2026-11-02T01:20:06.402Z"
+              }
+            ],
+            "lastSpecializedDay": "2026-11-02",
+            "specializations": {
+              "steel": 3,
+              "cookedFish": 4
+            },
+            "coworkerFiredAts": [
+              "2026-10-27T20:50:58.938Z"
+            ],
+            "wageNegotiated": 0.2,
+            "charmLuck": {
+              "amount": 3,
+              "until": "2026-11-03T01:00:00.000Z"
+            },
+            "estimate": {
+              "production": 1.98,
+              "wage": 0.12474,
+              "itemCode": "cookedFish"
+            },
+            "breakdown": {
+              "production": {
+                "base": 3,
+                "trained": 4,
+                "contributions": [
+                  {
+                    "code": "mentor",
+                    "delta": -1,
+                    "revealed": true
+                  },
+                  {
+                    "code": "specialization",
+                    "delta": 4,
+                    "revealed": true,
+                    "percent": true
+                  }
+                ],
+                "total": 6
+              },
+              "luck": {
+                "base": 3,
+                "trained": 4,
+                "contributions": [
+                  {
+                    "code": "luckyCharm",
+                    "delta": 3,
+                    "revealed": true
+                  }
+                ],
+                "total": 10
+              },
+              "responsibility": {
+                "base": 3,
+                "trained": 0,
+                "contributions": [],
+                "total": 3
+              }
+            },
+            "happinessBreakdown": {
+              "base": 50,
+              "contributions": [
+                {
+                  "reason": "responsibility",
+                  "delta": 9,
+                  "revealed": true
+                },
+                {
+                  "reason": "incomeTax",
+                  "delta": -4,
+                  "revealed": true
+                }
+              ],
+              "mitigated": 0,
+              "value": 55,
+              "quitChance": 0
+            },
+            "productionBonus": {
+              "total": 32,
+              "contributions": [
+                {
+                  "source": "management",
+                  "percent": 18
+                },
+                {
+                  "source": "coreRegion",
+                  "percent": 5
+                },
+                {
+                  "source": "happiness",
+                  "percent": 5
+                },
+                {
+                  "source": "specialization",
+                  "percent": 4
+                }
+              ]
+            },
+            "trainingsPerDay": 1
+          },
+          {
+            "_id": "6ae1b4bd9679b16cba488212",
+            "owner": "6a0cb2f8d164a1cfbf44e567",
+            "company": "6a1d5c63dfffb1404a52ff7a",
+            "region": "6813b7069403bc4170a5d7f5",
+            "name": "Edna Powlowski-McCullough",
+            "gender": "female",
+            "age": 47,
+            "base": {
+              "production": 6,
+              "luck": 1,
+              "responsibility": 4
+            },
+            "trained": {
+              "production": 4,
+              "luck": 0,
+              "responsibility": 0
+            },
+            "revealed": {
+              "production": true,
+              "luck": true,
+              "responsibility": true
+            },
+            "traits": [
+              {
+                "code": "girlPower",
+                "revealed": true
+              },
+              {
+                "code": "modest",
+                "revealed": true
+              }
+            ],
+            "potential": 5,
+            "potentialMax": 5,
+            "wage": 0.154373,
+            "wageExpectation": 1.223,
+            "nationality": "6813b6d446e731854c7ac7e5",
+            "retireAskAt": "2026-11-19T08:39:25.292Z",
+            "createdAt": "2026-10-28T08:39:25.293Z",
+            "updatedAt": "2026-11-02T00:03:21.801Z",
+            "__v": 0,
+            "lastSpecializedDay": "2026-11-02",
+            "specializations": {
+              "steel": 2,
+              "cookedFish": 4
+            },
+            "lastTrainedAt": "2026-11-01T01:13:30.060Z",
+            "trainingsToday": 1,
+            "trainingHistory": [
+              {
+                "card": "drill",
+                "rarity": "common",
+                "stat": "production",
+                "delta": 1,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 1
+                },
+                "pickedAt": "2026-10-28T11:51:23.643Z"
+              },
+              {
+                "card": "habit",
+                "rarity": "legendary",
+                "traitTo": "girlPower",
+                "traitTo2": "modest",
+                "outcome": {
+                  "gained": [
+                    {
+                      "code": "girlPower",
+                      "revealed": true
+                    },
+                    {
+                      "code": "modest",
+                      "revealed": true
+                    }
+                  ]
+                },
+                "pickedAt": "2026-10-29T06:27:55.628Z"
+              },
+              {
+                "card": "secondWind",
+                "rarity": "rare",
+                "delta": 2,
+                "outcome": {
+                  "potentialMax": 5
+                },
+                "pickedAt": "2026-10-30T00:03:29.357Z"
+              },
+              {
+                "card": "drill",
+                "rarity": "uncommon",
+                "stat": "production",
+                "delta": 2,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 2
+                },
+                "pickedAt": "2026-10-31T07:24:57.239Z"
+              },
+              {
+                "card": "drill",
+                "rarity": "common",
+                "stat": "production",
+                "delta": 1,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 1
+                },
+                "pickedAt": "2026-11-01T01:13:32.742Z"
+              }
+            ],
+            "charmLuck": {
+              "amount": 3,
+              "until": "2026-11-03T01:00:00.000Z"
+            },
+            "estimate": {
+              "production": 3,
+              "wage": 0.154373,
+              "itemCode": "cookedFish"
+            },
+            "breakdown": {
+              "production": {
+                "base": 2,
+                "trained": 4,
+                "contributions": [
+                  {
+                    "code": "mentor",
+                    "delta": 2,
+                    "revealed": true
+                  },
+                  {
+                    "code": "girlPower",
+                    "delta": 15,
+                    "revealed": true,
+                    "percent": true
+                  },
+                  {
+                    "code": "specialization",
+                    "delta": 4,
+                    "revealed": true,
+                    "percent": true
+                  }
+                ],
+                "total": 8
+              },
+              "luck": {
+                "base": 1,
+                "trained": 0,
+                "contributions": [
+                  {
+                    "code": "luckyCharm",
+                    "delta": 3,
+                    "revealed": true
+                  }
+                ],
+                "total": 4
+              },
+              "responsibility": {
+                "base": 4,
+                "trained": 0,
+                "contributions": [],
+                "total": 4
+              }
+            },
+            "happinessBreakdown": {
+              "base": 50,
+              "contributions": [
+                {
+                  "reason": "responsibility",
+                  "delta": 12,
+                  "revealed": true
+                },
+                {
+                  "reason": "incomeTax",
+                  "delta": -4,
+                  "revealed": true
+                }
+              ],
+              "mitigated": 0,
+              "value": 58,
+              "quitChance": 0
+            },
+            "productionBonus": {
+              "total": 50,
+              "contributions": [
+                {
+                  "source": "management",
+                  "percent": 18
+                },
+                {
+                  "source": "coreRegion",
+                  "percent": 5
+                },
+                {
+                  "source": "happiness",
+                  "percent": 8
+                },
+                {
+                  "source": "specialization",
+                  "percent": 4
+                },
+                {
+                  "source": "girlPower",
+                  "percent": 15
+                }
+              ]
+            },
+            "trainingsPerDay": 1
+          },
+          {
+            "_id": "6ae22034be5d0cccd6cb4c55",
+            "owner": "6a0cb2f8d164a1cfbf44e567",
+            "company": "6a1d5c63dfffb1404a52ff7a",
+            "region": "6813b7069403bc4170a5d7f5",
+            "name": "Victor Stanton",
+            "gender": "male",
+            "age": 23,
+            "base": {
+              "production": 4,
+              "luck": 1,
+              "responsibility": 5
+            },
+            "trained": {
+              "production": 1,
+              "luck": 0,
+              "responsibility": 1
+            },
+            "revealed": {
+              "production": true,
+              "luck": true,
+              "responsibility": true
+            },
+            "traits": [
+              {
+                "code": "improviser",
+                "revealed": true
+              },
+              {
+                "code": "luckyCharm",
+                "revealed": true
+              }
+            ],
+            "potential": 6,
+            "potentialMax": 8,
+            "wage": 0.075636,
+            "wageExpectation": 0.764,
+            "nationality": "6813b6d446e731854c7ac7e5",
+            "retireAskAt": "2026-12-13T16:17:56.866Z",
+            "createdAt": "2026-10-28T16:17:56.867Z",
+            "updatedAt": "2026-11-02T01:20:14.307Z",
+            "__v": 0,
+            "lastSpecializedDay": "2026-11-02",
+            "specializations": {
+              "steel": 2,
+              "cookedFish": 4
+            },
+            "lastTrainedAt": "2026-11-02T01:20:11.731Z",
+            "trainingsToday": 1,
+            "trainingHistory": [
+              {
+                "card": "drill",
+                "rarity": "common",
+                "stat": "production",
+                "delta": 1,
+                "outcome": {
+                  "stat": "production",
+                  "statGain": 1
+                },
+                "pickedAt": "2026-10-28T17:22:52.424Z"
+              },
+              {
+                "card": "secondWind",
+                "rarity": "epic",
+                "delta": 3,
+                "outcome": {
+                  "potentialMax": 6
+                },
+                "pickedAt": "2026-10-29T06:29:26.114Z"
+              },
+              {
+                "card": "negotiation",
+                "rarity": "rare",
+                "delta": 0.2,
+                "outcome": {
+                  "wageExpectation": 0.764
+                },
+                "pickedAt": "2026-10-30T00:03:36.303Z"
+              },
+              {
+                "card": "habit",
+                "rarity": "legendary",
+                "traitTo": "improviser",
+                "traitTo2": "luckyCharm",
+                "outcome": {
+                  "gained": [
+                    {
+                      "code": "improviser",
+                      "revealed": true
+                    },
+                    {
+                      "code": "luckyCharm",
+                      "revealed": true
+                    }
+                  ]
+                },
+                "pickedAt": "2026-10-31T07:25:13.251Z"
+              },
+              {
+                "card": "drill",
+                "rarity": "common",
+                "stat": "responsibility",
+                "delta": 1,
+                "outcome": {
+                  "stat": "responsibility",
+                  "statGain": 1
+                },
+                "pickedAt": "2026-11-01T01:13:38.797Z"
+              },
+              {
+                "card": "secondWind",
+                "rarity": "rare",
+                "delta": 2,
+                "outcome": {
+                  "potentialMax": 8
+                },
+                "pickedAt": "2026-11-02T01:20:14.307Z"
+              }
+            ],
+            "wageNegotiated": 0.2,
+            "estimate": {
+              "production": 2.44,
+              "wage": 0.075636,
+              "itemCode": "cookedFish"
+            },
+            "breakdown": {
+              "production": {
+                "base": 3,
+                "trained": 1,
+                "contributions": [
+                  {
+                    "code": "mentor",
+                    "delta": 2,
+                    "revealed": true
+                  },
+                  {
+                    "code": "improviser",
+                    "delta": 25,
+                    "revealed": true,
+                    "percent": true
+                  },
+                  {
+                    "code": "specialization",
+                    "delta": 4,
+                    "revealed": true,
+                    "percent": true
+                  }
+                ],
+                "total": 6
+              },
+              "luck": {
+                "base": 1,
+                "trained": 0,
+                "contributions": [],
+                "total": 1
+              },
+              "responsibility": {
+                "base": 4,
+                "trained": 1,
+                "contributions": [],
+                "total": 5
+              }
+            },
+            "happinessBreakdown": {
+              "base": 50,
+              "contributions": [
+                {
+                  "reason": "responsibility",
+                  "delta": 15,
+                  "revealed": true
+                },
+                {
+                  "reason": "incomeTax",
+                  "delta": -4,
+                  "revealed": true
+                }
+              ],
+              "mitigated": 0,
+              "value": 61,
+              "quitChance": 0
+            },
+            "productionBonus": {
+              "total": 63,
+              "contributions": [
+                {
+                  "source": "management",
+                  "percent": 18
+                },
+                {
+                  "source": "coreRegion",
+                  "percent": 5
+                },
+                {
+                  "source": "happiness",
+                  "percent": 11
+                },
+                {
+                  "source": "specialization",
+                  "percent": 4
+                },
+                {
+                  "source": "improviser",
+                  "percent": 25
+                }
+              ]
+            },
+            "trainingsPerDay": 1
+          }
+        ],
+        "hourly": {
+          "itemCode": "cookedFish",
+          "production": 7.42,
+          "toolboxes": 0.015,
+          "wageCost": 0.354749,
+          "managerCost": 0,
+          "cap": 3
+        }
+      }
+    }
+  ],
+  "regions": {
+    "6813b7069403bc4170a5d7f5": {
+      "_id": "6813b7069403bc4170a5d7f5",
+      "code": "us-north-west",
+      "country": "6813b6d446e731854c7ac7e5",
+      "initialCountry": "6813b6d446e731854c7ac7e5",
+      "neighbors": [
+        "6813b7069403bc4170a5d7fb",
+        "6813b7069403bc4170a5d7ec",
+        "6813b7069403bc4170a5d7f2",
+        "6813b7079403bc4170a5d84f",
+        "6813b7079403bc4170a5d852"
+      ],
+      "isCapital": false,
+      "isLinkedToCapital": true,
+      "upgradesV2": {
+        "upgrades": {}
+      },
+      "name": "Northwestern USA",
+      "mainCity": "Helena",
+      "development": 10.76,
+      "baseDevelopment": 10.76,
+      "countryCode": "us",
+      "position": [
+        -112.0391,
+        46.5891
+      ],
+      "biome": "plains",
+      "climate": "arid",
+      "__v": 32,
+      "resistance": 0,
+      "stats": {
+        "investedMoney": 0
+      },
+      "dates": {
+        "lastOwnershipChangeAt": "2026-10-15T08:28:05.561Z"
+      },
+      "resistanceMax": 1076,
+      "activeUpgradeLevels": {},
+      "lastBattleEndedAt": "2026-10-15T08:28:05.579Z",
+      "lastResistanceContributionAt": "2026-10-13T19:39:55.758Z",
+      "lastRevoltEndedAt": "2026-10-15T08:28:05.579Z",
+      "currentPopulation": 17,
+      "population": 7,
+      "residents": 11,
+      "companyCount": 278,
+      "income": {
+        "development": 0.8967,
+        "strategicResourcesBonus": 0,
+        "employeeIncomeTax": 0,
+        "managerIncomeTax": 0,
+        "govType": 0,
+        "total": 0.8967
+      },
+      "employeeCount": 560
+    }
+  },
+  "countries": [
+    {
+      "_id": "6813b6d446e731854c7ac7e5",
+      "name": "United States",
+      "code": "us",
+      "money": 43.11099999999192,
+      "orgs": [
+        "6813b6eb3e57e0601e792bbb"
+      ],
+      "taxes": {
+        "income": 4,
+        "market": 0,
+        "manager": 0
+      },
+      "allies": [
+        "6813b6d446e731854c7ac7b8",
+        "6813b6d446e731854c7ac7c0",
+        "6813b6d446e731854c7ac7ae",
+        "6873d0ea1758b40e712b5f7c",
+        "6813b6d546e731854c7ac85f",
+        "6813b6d546e731854c7ac848",
+        "6813b6d446e731854c7ac7eb",
+        "6813b6d446e731854c7ac7b2",
+        "6813b6d546e731854c7ac862",
+        "6813b6d546e731854c7ac845",
+        "683ddd2c24b5a2e114af15c3",
+        "6813b6d446e731854c7ac7bc"
+      ],
+      "warsWith": [
+        "6813b6d546e731854c7ac8b5",
+        "6813b6d546e731854c7ac8bb",
+        "6813b6d546e731854c7ac858",
+        "6813b6d446e731854c7ac7aa",
+        "6813b6d546e731854c7ac8a9",
+        "6813b6d546e731854c7ac8b8",
+        "6813b6d446e731854c7ac7b6",
+        "6813b6d546e731854c7ac85c",
+        "6813b6d546e731854c7ac8a6",
+        "6813b6d546e731854c7ac896",
+        "683ddd2c24b5a2e114af15d1",
+        "6813b6d446e731854c7ac7ba",
+        "6813b6d546e731854c7ac899",
+        "6813b6d546e731854c7ac88d",
+        "6adf5d1d58ce8dc7669676bb"
+      ],
+      "scheme": "blue",
+      "mapAccent": "dark",
+      "__v": 312,
+      "strategicResources": {
+        "resources": {
+          "rareEarths": [
+            "6813b7069403bc4170a5d7ec"
+          ]
+        }
+      },
+      "rankings": {
+        "countryRegionDiff": {
+          "value": -1,
+          "rank": 125,
+          "tier": "bronze"
+        },
+        "countryDamages": {
+          "value": 3119329244,
+          "rank": 52,
+          "tier": "gold"
+        },
+        "weeklyCountryDamages": {
+          "value": 122591,
+          "rank": 50,
+          "tier": "gold"
+        },
+        "weeklyCountryDamagesPerCitizen": {
+          "value": 1304.159574468085,
+          "rank": 63,
+          "tier": "gold"
+        },
+        "countryDevelopment": {
+          "value": 106.8,
+          "rank": 40,
+          "tier": "gold"
+        },
+        "countryActivePopulation": {
+          "value": 94,
+          "rank": 37,
+          "tier": "gold"
+        },
+        "countryWealth": {
+          "value": 35595.00837016752,
+          "rank": 30,
+          "tier": "platinum"
+        },
+        "countryBounty": {
+          "value": 165425.35081515976,
+          "rank": 30,
+          "tier": "platinum"
+        }
+      },
+      "currentBattleOrder": "683f709c5925203579dfcc01",
+      "updatedAt": "2026-11-02T01:30:02.595Z",
+      "discordUrl": "https://discord.gg/2m6Z2GrKUh",
+      "unrest": {
+        "barMax": 5880,
+        "bar": 0,
+        "lastContributionAt": "2026-11-01T00:15:46.101Z"
+      },
+      "nonAggressionUntil": {
+        "6813b6d446e731854c7ac7f8": "2026-08-15T14:42:47.977Z",
+        "6813b6d446e731854c7ac808": "2026-05-22T15:17:58.190Z",
+        "6813b6d546e731854c7ac848": "2026-05-22T15:18:02.766Z",
+        "6813b6d446e731854c7ac7bc": "2026-06-11T16:52:44.176Z",
+        "6813b6d546e731854c7ac896": "2026-05-23T00:47:31.355Z",
+        "6813b6d546e731854c7ac845": "2026-05-26T05:37:59.492Z",
+        "6813b6d546e731854c7ac835": "2026-05-26T18:54:28.141Z",
+        "683ddd2c24b5a2e114af15c3": "2026-05-26T18:54:31.873Z",
+        "6813b6d446e731854c7ac7fb": "2026-06-09T18:40:47.311Z",
+        "6813b6d546e731854c7ac85f": "2026-05-27T05:58:36.771Z",
+        "6813b6d546e731854c7ac862": "2026-05-27T05:58:46.037Z",
+        "6813b6d446e731854c7ac7a0": "2026-06-12T18:11:06.889Z",
+        "6813b6d446e731854c7ac79a": "2026-06-03T04:19:29.731Z",
+        "6813b6d446e731854c7ac7a2": "2026-06-10T03:48:58.648Z",
+        "6813b6d546e731854c7ac8ac": "2026-06-01T16:16:39.771Z",
+        "6813b6d446e731854c7ac7ef": "2026-06-01T16:16:42.992Z",
+        "6813b6d546e731854c7ac886": "2026-09-07T15:05:18.793Z",
+        "6813b6d446e731854c7ac7b4": "2026-06-09T21:16:03.598Z",
+        "6813b6d446e731854c7ac7b0": "2026-06-10T07:51:21.519Z",
+        "6813b6d546e731854c7ac82c": "2026-06-13T00:53:40.564Z",
+        "6813b6d546e731854c7ac88d": "2026-06-14T00:12:19.505Z",
+        "6813b6d546e731854c7ac899": "2026-06-14T03:17:22.976Z",
+        "6813b6d546e731854c7ac83f": "2026-06-17T09:10:43.805Z",
+        "6813b6d546e731854c7ac83c": "2026-10-21T17:15:16.019Z",
+        "6813b6d546e731854c7ac89c": "2026-07-06T10:12:17.568Z",
+        "6813b6d446e731854c7ac7b8": "2026-07-11T18:05:13.232Z",
+        "6813b6d446e731854c7ac79c": "2026-07-19T18:17:39.225Z",
+        "6813b6d546e731854c7ac855": "2026-08-01T22:47:34.239Z",
+        "69614d0e5d798a861630c58e": "2026-08-03T14:55:39.909Z",
+        "6873d0ea1758b40e712b5f60": "2026-08-10T06:34:09.695Z",
+        "6813b6d546e731854c7ac889": "2026-08-10T17:04:34.320Z",
+        "683ddd2c24b5a2e114af15d3": "2026-08-11T20:21:23.048Z",
+        "683ddd2c24b5a2e114af15cf": "2026-09-06T10:06:51.654Z",
+        "6813b6d546e731854c7ac8a3": "2026-09-09T22:03:33.420Z",
+        "6813b6d446e731854c7ac79e": "2026-09-17T18:09:50.365Z",
+        "6813b6d546e731854c7ac868": "2026-09-23T17:32:09.044Z",
+        "6813b6d446e731854c7ac7c0": "2026-10-21T14:39:02.189Z",
+        "6813b6d446e731854c7ac7a8": "2026-10-29T03:00:35.071Z",
+        "6813b6d546e731854c7ac82f": "2026-10-31T03:52:22.405Z",
+        "6813b6d446e731854c7ac7f2": "2026-10-31T15:22:50.225Z"
+      },
+      "coreDevelopment": 117.60823813321684,
+      "averageDevelopment": 112.25,
+      "currentDevelopment": 106.9,
+      "currentPopulation": 125,
+      "defensivePacts": [
+        "6813b6d446e731854c7ac7f8",
+        "6813b6d446e731854c7ac7fe",
+        "683ddd2c24b5a2e114af15d5",
+        "6813b6d446e731854c7ac808",
+        "6813b6d546e731854c7ac85f",
+        "6813b6d546e731854c7ac886",
+        "6813b6d446e731854c7ac7c0"
+      ],
+      "dates": {},
+      "allianceId": "6a935ce802f2f04bc1213e54",
+      "rulingParty": "6a6957020a2bf0665f368986",
+      "income": {
+        "development": 8.9,
+        "strategicResourcesBonus": 9.7884,
+        "employeeIncomeTax": 5.5433,
+        "managerIncomeTax": 0,
+        "govType": 0,
+        "total": 24.2317
+      }
+    }
+  ],
+  "prices": {
+    "fish": 3.8946612903225795,
+    "cookedFish": 8.901631578947395
+  },
+  "config": {
+    "items": {
+      "fish": {
+        "type": "raw",
+        "code": "fish",
+        "rarity": "common",
+        "productionPoints": 40,
+        "isDeposit": true,
+        "climates": [
+          "polar"
+        ],
+        "isTradable": true,
+        "IconComponent": {
+          "compare": null
+        }
+      },
+      "cookedFish": {
+        "type": "product",
+        "code": "cookedFish",
+        "rarity": "epic",
+        "productionPoints": 40,
+        "productionNeeds": {
+          "fish": 1
+        },
+        "flatStats": {
+          "healthRegenPercent": 20
+        },
+        "isConsumable": true,
+        "isTradable": true
+      }
+    },
+    "company": {
+      "constructionCostIncreasePerCompany": 50,
+      "moveCost": 5,
+      "changeItemCost": 5,
+      "depositResourceBonus": 30,
+      "destructionValuePercent": 80
+    },
+    "upgradesConfig": {
+      "headquarters": {
+        "canBeDisabled": true,
+        "pendingDurationHours": 3,
+        "canDowngrade": true,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 100,
+            "maintenanceCost": 1,
+            "stats": {
+              "attackBonus": 5
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 200,
+            "maintenanceCost": 2,
+            "stats": {
+              "attackBonus": 10
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 300,
+            "maintenanceCost": 5,
+            "stats": {
+              "attackBonus": 15
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 600,
+            "maintenanceCost": 10,
+            "stats": {
+              "attackBonus": 20
+            }
+          }
+        }
+      },
+      "dormitories": {
+        "canDowngrade": true,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 0,
+            "stats": {
+              "members": 5
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 200,
+            "stats": {
+              "members": 10
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 300,
+            "stats": {
+              "members": 15
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 400,
+            "stats": {
+              "members": 20
+            }
+          },
+          "5": {
+            "level": 5,
+            "steelCost": 500,
+            "stats": {
+              "members": 25
+            }
+          }
+        }
+      },
+      "bunker": {
+        "canDowngrade": true,
+        "pendingDurationHours": 12,
+        "canBeDisabled": true,
+        "canBeDestroyed": true,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 100,
+            "constructionPointsCost": 100,
+            "maintenanceCostCountryDevScale": 0.04,
+            "minimumMaintenanceCost": 1,
+            "stats": {
+              "defenseBonus": 5
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 200,
+            "constructionPointsCost": 200,
+            "maintenanceCostCountryDevScale": 0.08,
+            "minimumMaintenanceCost": 2,
+            "stats": {
+              "defenseBonus": 10
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 300,
+            "constructionPointsCost": 300,
+            "maintenanceCostCountryDevScale": 0.16,
+            "minimumMaintenanceCost": 5,
+            "stats": {
+              "defenseBonus": 15
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 500,
+            "constructionPointsCost": 500,
+            "maintenanceCostCountryDevScale": 0.32,
+            "minimumMaintenanceCost": 10,
+            "stats": {
+              "defenseBonus": 20
+            }
+          },
+          "5": {
+            "level": 5,
+            "steelCost": 1000,
+            "constructionPointsCost": 1000,
+            "maintenanceCostCountryDevScale": 0.64,
+            "minimumMaintenanceCost": 25,
+            "stats": {
+              "defenseBonus": 25
+            }
+          }
+        }
+      },
+      "pacificationCenter": {
+        "canDowngrade": true,
+        "pendingDurationHours": 12,
+        "canBeDisabled": true,
+        "canBeDestroyed": true,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 100,
+            "constructionPointsCost": 100,
+            "maintenanceCostRegionDevScale": 0.05,
+            "minimumMaintenanceCost": 1,
+            "stats": {
+              "resistanceGrowthReduction": 0.05
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 200,
+            "constructionPointsCost": 200,
+            "maintenanceCostRegionDevScale": 0.1,
+            "minimumMaintenanceCost": 2,
+            "stats": {
+              "resistanceGrowthReduction": 0.1
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 300,
+            "constructionPointsCost": 300,
+            "maintenanceCostRegionDevScale": 0.2,
+            "minimumMaintenanceCost": 5,
+            "stats": {
+              "resistanceGrowthReduction": 0.15
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 500,
+            "constructionPointsCost": 500,
+            "maintenanceCostRegionDevScale": 0.4,
+            "minimumMaintenanceCost": 10,
+            "stats": {
+              "resistanceGrowthReduction": 0.2
+            }
+          },
+          "5": {
+            "level": 5,
+            "steelCost": 1000,
+            "constructionPointsCost": 1000,
+            "maintenanceCostRegionDevScale": 0.8,
+            "minimumMaintenanceCost": 25,
+            "stats": {
+              "resistanceGrowthReduction": 0.25
+            }
+          }
+        }
+      },
+      "base": {
+        "canDowngrade": true,
+        "pendingDurationHours": 12,
+        "canBeDisabled": true,
+        "canBeDestroyed": true,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 100,
+            "constructionPointsCost": 100,
+            "maintenanceCostCountryDevScale": 0.04,
+            "minimumMaintenanceCost": 1,
+            "stats": {
+              "attackBonus": 5
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 200,
+            "constructionPointsCost": 200,
+            "maintenanceCostCountryDevScale": 0.08,
+            "minimumMaintenanceCost": 2,
+            "stats": {
+              "attackBonus": 10
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 300,
+            "constructionPointsCost": 300,
+            "maintenanceCostCountryDevScale": 0.16,
+            "minimumMaintenanceCost": 5,
+            "stats": {
+              "attackBonus": 15
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 500,
+            "constructionPointsCost": 500,
+            "maintenanceCostCountryDevScale": 0.32,
+            "minimumMaintenanceCost": 10,
+            "stats": {
+              "attackBonus": 20
+            }
+          },
+          "5": {
+            "level": 5,
+            "steelCost": 1000,
+            "constructionPointsCost": 1000,
+            "maintenanceCostCountryDevScale": 0.64,
+            "minimumMaintenanceCost": 25,
+            "stats": {
+              "attackBonus": 25
+            }
+          }
+        }
+      },
+      "storage": {
+        "canDowngrade": true,
+        "pendingDurationHours": 6,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 0,
+            "constructionPointsCost": 0,
+            "stats": {
+              "maxProduction": 200
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 10,
+            "constructionPointsCost": 20,
+            "stats": {
+              "maxProduction": 400
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 20,
+            "constructionPointsCost": 40,
+            "stats": {
+              "maxProduction": 600
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 40,
+            "constructionPointsCost": 80,
+            "stats": {
+              "maxProduction": 800
+            }
+          },
+          "5": {
+            "level": 5,
+            "steelCost": 80,
+            "constructionPointsCost": 160,
+            "stats": {
+              "maxProduction": 1000
+            }
+          },
+          "6": {
+            "level": 6,
+            "steelCost": 160,
+            "constructionPointsCost": 320,
+            "stats": {
+              "maxProduction": 1200
+            }
+          },
+          "7": {
+            "level": 7,
+            "steelCost": 320,
+            "constructionPointsCost": 680,
+            "stats": {
+              "maxProduction": 1400
+            }
+          }
+        }
+      },
+      "automatedEngine": {
+        "canDowngrade": true,
+        "pendingDurationHours": 6,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 0,
+            "constructionPointsCost": 0,
+            "stats": {
+              "dailyProd": 24
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 20,
+            "constructionPointsCost": 20,
+            "stats": {
+              "dailyProd": 48
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 40,
+            "constructionPointsCost": 40,
+            "stats": {
+              "dailyProd": 72
+            }
+          },
+          "4": {
+            "level": 4,
+            "steelCost": 80,
+            "constructionPointsCost": 80,
+            "stats": {
+              "dailyProd": 96
+            }
+          },
+          "5": {
+            "level": 5,
+            "steelCost": 160,
+            "constructionPointsCost": 160,
+            "stats": {
+              "dailyProd": 120
+            }
+          },
+          "6": {
+            "level": 6,
+            "steelCost": 320,
+            "constructionPointsCost": 320,
+            "stats": {
+              "dailyProd": 144
+            }
+          },
+          "7": {
+            "level": 7,
+            "steelCost": 640,
+            "constructionPointsCost": 680,
+            "stats": {
+              "dailyProd": 168
+            }
+          }
+        }
+      },
+      "breakRoom": {
+        "canDowngrade": true,
+        "levels": {
+          "1": {
+            "level": 1,
+            "steelCost": 0,
+            "stats": {
+              "maxWorkers": 1
+            }
+          },
+          "2": {
+            "level": 2,
+            "steelCost": 20,
+            "stats": {
+              "maxWorkers": 2
+            }
+          },
+          "3": {
+            "level": 3,
+            "steelCost": 80,
+            "stats": {
+              "maxWorkers": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}
